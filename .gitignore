@@ -1,0 +1,40 @@
+# Build output directories
+/bin/
+/obj/
+/build/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Windows executables and linker artifacts
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.iobj
+*.ipdb
+
+# Keep the required import library
+!import_lib/
+!import_lib/niifwu.lib
+
+# Unix-like and cross-platform binaries
+*.a
+*.so
+*.dylib
+*.o
+*.obj
+
+# IDE and installer artifacts
+*.suo
+*.user
+*.ncb
+*.aps
+*.opensdf
+*.sdf
+*.msi
+*.cab
